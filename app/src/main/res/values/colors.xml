@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="royal_blue">#FF155EEF</color>
+    <color name="deep_navy">#FF102A56</color>
+    <color name="light_bg">#FFF5F7FC</color>
+    <color name="light_blue">#FFEAF1FF</color>
+    <color name="dark_bg">#FF0B1220</color>
+    <color name="dark_surface">#FF172338</color>
+    <color name="dark_primary">#FF4385FF</color>
+    <color name="dark_text">#FFF5F7FF</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

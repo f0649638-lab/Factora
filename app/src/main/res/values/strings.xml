@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">فاکتورا</string>
+    <string name="app_name_en">Factora</string>
+    <string name="app_tagline">مدیریت حرفه‌ای کسب‌وکار شما</string>
+    <string name="app_slogan">همه کسب‌وکارت، یک‌جا</string>
+    <string name="nav_home">خانه</string>
+    <string name="nav_invoices">فاکتورها</string>
+    <string name="nav_products">محصولات</string>
+    <string name="nav_reports">گزارش‌ها</string>
+    <string name="nav_more">بیشتر</string>
+    <string name="action_save">ذخیره</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">ویرایش</string>
+    <string name="action_add">افزودن</string>
+    <string name="action_confirm">تأیید</string>
+    <string name="action_share">اشتراک‌گذاری</string>
+    <string name="action_print">چاپ</string>
+    <string name="action_export_pdf">خروجی PDF</string>
+    <string name="action_export_csv">خروجی CSV</string>
+    <string name="action_back">بازگشت</string>
+    <string name="action_search">جستجو...</string>
+    <string name="error_empty_field">لطفاً این فیلد را تکمیل کنید</string>
+    <string name="error_invalid_number">مقدار عددی نامعتبر است</string>
+    <string name="error_negative_amount">مبلغ نمی‌تواند منفی باشد</string>
+    <string name="error_insufficient_stock">موجودی انبار کافی نیست</string>
+    <string name="error_invalid_phone">شماره تماس معتبر نیست</string>
+    <string name="error_duplicate_code">این کد قبلاً ثبت شده است</string>
+    <string name="welcome_title">خوش آمدید!</string>
+    <string name="today_summary">خلاصه امروز</string>
+    <string name="quick_actions">دسترسی سریع</string>
+    <string name="recent_activity">فعالیت‌های اخیر</string>
+</resources>

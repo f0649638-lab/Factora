@@ -1,0 +1,6 @@
+{
+  "name": "فاکتورا | Factora",
+  "description": "مدیریت حرفه‌ای کسب‌وکار، فاکتور، انبار، فروشگاه، کارخانه، حسابداری و گزارش‌ها به صورت آفلاین‌محور",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
